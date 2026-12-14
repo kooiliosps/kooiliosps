@@ -5,7 +5,7 @@
 <table align="right">
   <tr>
     <td align="center">
-      <br />
+     <br />
       <sub>
         <b>≠ · · </b>Cynthia ♡ Cindy / koi<br />
         <b>She / her</b >  . Any is okay !<br />
