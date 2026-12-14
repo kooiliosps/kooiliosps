@@ -36,7 +36,11 @@
 ⠀<img width="200" height="300" alt="fe6b7040-bb76-48a5-ab29-0b71e9e6929c_removalai_preview" src="https://github.com/user-attachments/assets/5f8052e1-9fd5-46e5-9ab6-3b9d4389b572" />
 
 
-
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314qhiq3azhffaenhvhzau26imce&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=false">
+  </a>
+</p>
 
 
 
