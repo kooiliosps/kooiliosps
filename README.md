@@ -7,7 +7,7 @@
     <td align="center">
      <br />
      <sub>
-        <b>≠ · · </b>Cynthia ♡ Cindy / koi<br />
+       <b>≠ · · </b>Cynthia ♡ Cindy / koi<br />
         <b>She / her</b >  . Any is okay !<br />
         <b>isfp</b> | so/sx <b>398 - 6w5 9w8</b><br />
         Pattie Boyd <b>irl / .</b> FTI + DNIDBLs <b>♡</b>
