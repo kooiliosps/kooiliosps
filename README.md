@@ -48,14 +48,7 @@
 <table>
   <tr>
     <td width="45%" align="center" valign="middle">
-
-    </td>
-    <td width="55%" align="center" valign="middle">
-      <table>
-        <tr>
-          <td align="center">
-            <br />
-
+     <img width="735" height="382" alt="1000022247" src="https://github.com/user-attachments/assets/3f8812a1-4f11-495d-8d5a-c87c725c23be" />
 
 
 
