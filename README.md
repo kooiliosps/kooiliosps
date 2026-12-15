@@ -21,7 +21,7 @@
 <br /><br />
       <sub><b>𓏲﹕     ﹕⸝⸝</b></sub><br/>
         AIWEC &nbsp;&nbsp; ♡ &nbsp;&nbsp; <b>c*h</b> always available!<br />
-        <b>SAFE SERVER #2<br />
+        <b>SAFE SERVER #2/1<br />
          <b>Ask 2 take inspo.</b> DNC + W2I
       </sub>
       <br /><br />
