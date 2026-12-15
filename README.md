@@ -1,4 +1,5 @@
- # <img width="736" height="414" alt="1000021681" src="https://github.com/user-attachments/assets/f7aa4ec0-1c87-4f94-a85e-66f5d7bb6b02" />
+ # <img width="736" height="414" alt="1000022250" src="https://github.com/user-attachments/assets/bb638c13-b735-4b01-8976-ab86cfda4dec" />
+
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[![Typing SVG](https://readme-typing-svg.demolab.com?font=Sevillana&size=30&duration=5010&pause=1020&color=F7F7F7&width=435&lines=It's+being+here+now+that's+important.;There's+no+past.;And+there's+no+future.;Time+is+a+very+misleading+thing.;All+there+is+ever%2C+is+the+now.)](https://git.io/typing-svg)
 
 
