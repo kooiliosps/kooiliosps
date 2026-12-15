@@ -38,13 +38,23 @@
      <sub>
        <b>The Beatles</b> ♡ <br />
         <b>George Harrison <b><b>#1 Fan/Glazer<br />
-        <b>I</b> / me / mine</b><br />
-<br />
+        <b>I</b> / me / mine  .  🙵+</b><br />
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314qhiq3azhffaenhvhzau26imce&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314qhiq3azhffaenhvhzau26imce&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
   </a>
 </p>
+
+<table>
+  <tr>
+    <td width="45%" align="center" valign="middle">
+
+    </td>
+    <td width="55%" align="center" valign="middle">
+      <table>
+        <tr>
+          <td align="center">
+            <br />
 
 
 
