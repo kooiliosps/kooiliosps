@@ -26,7 +26,7 @@
       </sub>
       <br /><br />
       <sub>
-       ࣪<a href="https://rentry.co/3gq93p7w"><b>Rentry</b></a> , <a href="https://colormytree.me/2026/01M9WH5GB7ZGVJ49SG77NK04KB"><b>Color my 🎄</b></a> , <a href="https://halo.rip/preview"><b>HALO</b></a>
+       ࣪<a href="https://rentry.co/cynthii"><b>Rentry</b></a> , <a href="https://colormytree.me/2026/01M9WH5GB7ZGVJ49SG77NK04KB"><b>Color my 🎄</b></a> , <a href="https://halo.rip/preview"><b>HALO</b></a>
       </sub>
       <br /><br />
     </td>
