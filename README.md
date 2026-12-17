@@ -1,5 +1,5 @@
  <p align="center"> 
-  <img width="736" height="195" alt="1000022348" src="https://github.com/user-attachments/assets/15e6f460-07e5-481d-9110-ab4aa8a33301" /></p>
+  <img width="900" height="150" alt="1000022348" src="https://api.removal.ai/download/g1/preview/852e9d38-884e-40ee-a917-af7d95f123d1.png" /></p>
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[![Typing SVG](https://readme-typing-svg.demolab.com?font=Sevillana&size=30&duration=5010&pause=1020&color=F7F7F7&width=435&lines=It's+being+here+now+that's+important.;There's+no+past.;And+there's+no+future.;Time+is+a+very+misleading+thing.;All+there+is+ever%2C+is+the+now.)](https://git.io/typing-svg)
 
@@ -13,6 +13,7 @@
         <b>She / her</b >  . Any is okay !<br />
         Pattie Boyd <b>irl / .</b> FTI + DNIDBLs <b>♡</b>
       </sub>
+      <br /><br />
       <br /><br />
       
 <img width="100" height="100" height="600" alt="3cac6e6e-d899-4cde-a53c-527546912ac6_removalai_preview" src="https://github.com/user-attachments/assets/856ad6d1-2d24-49e5-8205-e2fb66fdd2e1" />
@@ -43,7 +44,7 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314qhiq3azhffaenhvhzau26imce&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
   </a>
 </p>
-
+         
 <table>
   <tr>
     <td width="45%" align="center" valign="middle">
