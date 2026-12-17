@@ -44,8 +44,7 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314qhiq3azhffaenhvhzau26imce&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
   </a>
 </p>
-         
-<table>
+      <table>
   <tr>
     <td width="45%" align="center" valign="middle">
      <img width="300" height="150" alt="1000022247" src="https://github.com/user-attachments/assets/3f8812a1-4f11-495d-8d5a-c87c725c23be" />
