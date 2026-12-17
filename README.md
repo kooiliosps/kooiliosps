@@ -11,7 +11,6 @@
      <sub>
        <b>≠ · · </b>Cynthia ♡ Cindy / koi<br />
         <b>She / her</b >  . Any is okay !<br />
-        <b>isfp</b> | so/sx <b>398 - 6w5 9w8</b><br />
         Pattie Boyd <b>irl / .</b> FTI + DNIDBLs <b>♡</b>
       </sub>
       <br /><br />
@@ -21,12 +20,11 @@
 <br /><br />
       <sub><b>𓏲﹕     ﹕⸝⸝</b></sub><br/>
         AIWEC &nbsp;&nbsp; ♡ &nbsp;&nbsp; <b>c*h</b> always available!<br />
-        <b>SAFE SERVER #2/1<br />
          <b>Ask 2 take inspo.</b> DNC + W2I
       </sub>
       <br /><br />
       <sub>
-       ࣪<a href="https://rentry.co/cynthii"><b>Rentry</b></a> , <a href="https://colormytree.me/2026/01M9WH5GB7ZGVJ49SG77NK04KB"><b>Color my 🎄</b></a> , <a href="https://halo.rip/preview"><b>HALO</b></a>
+       ࣪<a href="https://rentry.co/cynthii"><b>Rentry</b></a> , <a href="https://colormytree.me/2026/01M9WH5GB7ZGVJ49SG77NK04KB"><b>🎄</b></a> , <a href="https://halo.rip/preview"><b>HALO</b></a>
       </sub>
       <br /><br />
     </td>
