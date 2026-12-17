@@ -1,5 +1,5 @@
  <p align="center"> 
-  <img width="900" height="150" alt="1000022348" src="https://api.removal.ai/download/g1/preview/852e9d38-884e-40ee-a917-af7d95f123d1.png" /></p>
+  <img width="900" height="150" alt="1000022348" src="https://api.removal.ai/download/g1/preview/06252336-6bda-4d97-a778-d9d24ec7e86f.png" /></p>
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[![Typing SVG](https://readme-typing-svg.demolab.com?font=Sevillana&size=30&duration=5010&pause=1020&color=F7F7F7&width=435&lines=It's+being+here+now+that's+important.;There's+no+past.;And+there's+no+future.;Time+is+a+very+misleading+thing.;All+there+is+ever%2C+is+the+now.)](https://git.io/typing-svg)
 
